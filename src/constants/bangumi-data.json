@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T02:08:57.711Z",
+  "generatedAt": "2026-12-04T04:12:09.527Z",
   "userId": "1288644",
   "apiUrl": "https://api.bgm.tv",
   "counts": {
@@ -30,53 +30,53 @@
           "tags": [
             {
               "name": "搞笑",
-              "count": 2400,
-              "total_count": 665387
+              "count": 2406,
+              "total_count": 665492
             },
             {
               "name": "漫画改",
-              "count": 1832,
-              "total_count": 903331
+              "count": 1834,
+              "total_count": 903514
             },
             {
               "name": "2026年7月",
               "count": 1768,
-              "total_count": 31080
+              "total_count": 31099
             },
             {
               "name": "日常",
-              "count": 1594,
-              "total_count": 421876
+              "count": 1597,
+              "total_count": 421966
             },
             {
               "name": "TV",
-              "count": 1443,
-              "total_count": 1461109
+              "count": 1444,
+              "total_count": 1461352
             },
             {
               "name": "重口",
-              "count": 1128,
-              "total_count": 10266
+              "count": 1131,
+              "total_count": 10269
             },
             {
               "name": "BiburyAnimationStudios",
               "count": 963,
-              "total_count": 5904
+              "total_count": 5906
             },
             {
               "name": "喜剧",
-              "count": 905,
-              "total_count": 41920
+              "count": 908,
+              "total_count": 41951
             },
             {
               "name": "日本",
               "count": 823,
-              "total_count": 323346
+              "total_count": 323496
             },
             {
               "name": "2026",
-              "count": 789,
-              "total_count": 59480
+              "count": 790,
+              "total_count": 59547
             }
           ],
           "score": 7.5,
@@ -84,8 +84,8 @@
           "id": 622206,
           "eps": 12,
           "volumes": 0,
-          "collection_total": 28403,
-          "rank": 837
+          "collection_total": 28447,
+          "rank": 835
         },
         "subject_id": 622206,
         "vol_status": 0,
